@@ -1,6 +1,6 @@
 # Plamen Valentinov Kolev
 
-Software engineer at [DataCebo](https://datacebo.com), previously at [MIT's Data to AI Lab](https://dai.lids.mit.edu/).
+Senior Software Engineer at [DataCebo](https://datacebo.com), previously at [MIT's Data to AI Lab](https://dai.lids.mit.edu/).
 
 ## Selected projects
 
